@@ -1,0 +1,478 @@
+/* Layout Utama */
+.pageWrapper {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f0f7ff;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #1e293b;
+}
+
+/* Sidebar Styling */
+.sidebar {
+  width: 260px;
+  background-color: #ffffff;
+  border-right: 1px solid #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.5rem 1rem;
+  flex-shrink: 0;
+}
+
+.logoWrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+  padding-left: 0.5rem;
+}
+
+.logoIcon {
+  width: 42px;
+  height: 42px;
+}
+
+.logoTitle {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #006699;
+  margin: 0;
+}
+
+.logoSubtitle {
+  font-size: 0.75rem;
+  color: #0284c7;
+  margin: 0;
+  font-weight: 600;
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.navItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  color: #0284c7;
+  transition: all 0.2s ease-in-out;
+}
+
+.navItem svg {
+  color: #0284c7;
+}
+
+.navItem:hover {
+  background-color: #e0f2fe;
+}
+
+.navItemActive {
+  background-color: #e0f2fe;
+  color: #0284c7;
+  font-weight: 600;
+}
+
+.logoutBtn {
+  width: 100%;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  background-color: #e0f2fe;
+  color: #006699;
+  border: none;
+  font-weight: 700;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  text-align: center;
+}
+
+.logoutBtn:hover {
+  background-color: #bae6fd;
+}
+
+/* Main Content Area */
+.mainContent {
+  flex: 1;
+  padding: 2rem 2.5rem;
+  overflow-y: auto;
+}
+
+/* Top Bar */
+.topBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.75rem;
+}
+
+.pageTitle {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #006699;
+  margin: 0;
+}
+
+.userInfo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.userName {
+  font-weight: 700;
+  font-size: 0.875rem;
+  color: #006699;
+}
+
+.userAvatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: #7dd3fc;
+  color: #0284c7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Top Overview Section (Left Donut Card + Right 2x2 Grid) */
+.overviewGrid {
+  display: grid;
+  grid-template-columns: 1fr 2.15fr;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  align-items: stretch;
+}
+
+@media (max-width: 1024px) {
+  .overviewGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Left Card: Total Progres */
+.totalProgressCard {
+  background-color: #f8fafc;
+  border: 1px solid #bae6fd;
+  border-radius: 0.85rem;
+  padding: 1.5rem 1.75rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.totalProgressTitle {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0;
+}
+
+.donutWrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 1.25rem 0;
+  position: relative;
+}
+
+.donutSvg {
+  width: 116px;
+  height: 116px;
+  transform: rotate(-90deg);
+}
+
+.donutPercentage {
+  position: absolute;
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: #006699;
+}
+
+.progressSummaryRows {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.summaryRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.775rem;
+}
+
+.summaryLabel {
+  color: #64748b;
+  font-weight: 500;
+}
+
+.summaryValue {
+  color: #0f172a;
+  font-weight: 700;
+}
+
+/* Right 2x2 Grid: Subject Cards */
+.subjectsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+}
+
+@media (max-width: 640px) {
+  .subjectsGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.subjectCard {
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 0.85rem;
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
+}
+
+.subjectTopRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.15rem;
+}
+
+.iconBoxBlue {
+  width: 34px;
+  height: 34px;
+  border-radius: 0.5rem;
+  background-color: #bae6fd;
+  color: #006699;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.iconBoxGray {
+  width: 34px;
+  height: 34px;
+  border-radius: 0.5rem;
+  background-color: #e2e8f0;
+  color: #475569;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.iconBoxIndigo {
+  width: 34px;
+  height: 34px;
+  border-radius: 0.5rem;
+  background-color: #e0e7ff;
+  color: #3730a3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.badgeComplete {
+  background-color: #dcfce7;
+  color: #16a34a;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  padding: 0.22rem 0.7rem;
+  border-radius: 9999px;
+}
+
+.badgeInProgress {
+  background-color: #ffedd5;
+  color: #ea580c;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  padding: 0.22rem 0.7rem;
+  border-radius: 9999px;
+}
+
+.subjectName {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0 0 0.65rem 0;
+}
+
+.progressBarTrack {
+  width: 100%;
+  height: 7px;
+  background-color: #e2e8f0;
+  border-radius: 9999px;
+  overflow: hidden;
+  margin-bottom: 0.45rem;
+}
+
+.progressBarFill {
+  height: 100%;
+  background-color: #00aeef;
+  border-radius: 9999px;
+}
+
+.progressFooterText {
+  text-align: right;
+  font-size: 0.725rem;
+  font-weight: 600;
+  color: #475569;
+  margin: 0;
+}
+
+/* Bottom Section: Pusat Dokumen Kurikulum */
+.docSectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.docSectionTitle {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0;
+}
+
+.filterWrapper {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.filterIcon {
+  position: absolute;
+  left: 0.85rem;
+  color: #334155;
+  pointer-events: none;
+}
+
+.categorySelect {
+  appearance: none;
+  background-color: #e0e7ff;
+  border: 1px solid #cbd5e1;
+  border-radius: 0.5rem;
+  padding: 0.45rem 1rem 0.45rem 2.25rem;
+  font-size: 0.775rem;
+  font-weight: 600;
+  color: #1e293b;
+  cursor: pointer;
+  outline: none;
+}
+
+.categorySelect:hover {
+  background-color: #dbeafe;
+}
+
+/* Document Table Card */
+.tableCard {
+  background-color: #ffffff;
+  border-radius: 0.85rem;
+  border: 1px solid #cbd5e1;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
+}
+
+.tableWrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.table th {
+  background-color: #e0e7ff;
+  padding: 0.95rem 1.5rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #334155;
+}
+
+.table td {
+  padding: 1.05rem 1.5rem;
+  border-bottom: 1px solid #cbd5e1;
+  font-size: 0.8rem;
+  vertical-align: middle;
+}
+
+.table tr:last-child td {
+  border-bottom: none;
+}
+
+.docNameCell {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.docIcon {
+  color: #006699;
+  flex-shrink: 0;
+}
+
+.docTitle {
+  font-weight: 700;
+  color: #1e293b;
+  line-height: 1.35;
+}
+
+.docCategory {
+  color: #64748b;
+  line-height: 1.35;
+}
+
+.docDate {
+  color: #475569;
+  font-weight: 500;
+}
+
+.statusVerified {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: #16a34a;
+  font-weight: 700;
+  font-size: 0.75rem;
+}
+
+.statusPending {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: #64748b;
+  font-weight: 600;
+  font-size: 0.75rem;
+  line-height: 1.25;
+}
+
+.previewBtn {
+  background: none;
+  border: none;
+  color: #0284c7;
+  font-size: 0.775rem;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 0;
+}
+
+.previewBtn:hover {
+  text-decoration: underline;
+}

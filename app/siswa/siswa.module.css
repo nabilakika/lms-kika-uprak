@@ -1,0 +1,332 @@
+/* Container Utama Page */
+.pageWrapper {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f1f5f9;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #1e293b;
+}
+
+/* Sidebar Navigation */
+.sidebar {
+  width: 260px;
+  background-color: #ffffff;
+  border-right: 1px solid #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.5rem 1rem;
+  flex-shrink: 0;
+}
+
+.logoWrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+  padding-left: 0.5rem;
+}
+
+.logoIcon {
+  width: 42px;
+  height: 42px;
+}
+
+.logoTitle {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0;
+}
+
+.logoSubtitle {
+  font-size: 0.75rem;
+  color: #0284c7;
+  margin: 0;
+  font-weight: 600;
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+/* Nav Item Regular */
+.navItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  color: #0284c7;
+  transition: all 0.2s ease-in-out;
+}
+
+.navItem svg {
+  color: #0284c7;
+}
+
+.navItem:hover {
+  background-color: #e0f2fe;
+}
+
+/* Nav Item Aktif */
+.navItemActive {
+  background-color: #e0f2fe;
+  color: #0284c7;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.logoutBtn {
+  width: 100%;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  background-color: #e0f2fe;
+  color: #0284c7;
+  border: none;
+  font-weight: 600;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  text-align: center;
+}
+
+.logoutBtn:hover {
+  background-color: #bae6fd;
+}
+
+/* Main Content Area */
+.mainContent {
+  flex: 1;
+  padding: 2rem 2.5rem;
+  overflow-y: auto;
+}
+
+/* Top Header Bar */
+.topBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1.5rem;
+}
+
+.pageTitle {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #0284c7;
+  margin: 0 0 0.25rem 0;
+}
+
+.pageSubtitle {
+  font-size: 0.8125rem;
+  color: #64748b;
+  margin: 0;
+}
+
+.userInfo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.userName {
+  font-weight: 600;
+  font-size: 0.875rem;
+  color: #1e293b;
+}
+
+.userAvatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: #38bdf8;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Welcome Hero Banner */
+.welcomeBanner {
+  background: linear-gradient(90deg, #7dd3fc 0%, #38bdf8 35%, #ffffff 100%);
+  border-radius: 1rem;
+  padding: 2rem 2.25rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 12px rgba(14, 165, 233, 0.08);
+}
+
+.welcomeTitle {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0 0 0.5rem 0;
+}
+
+.welcomeText {
+  font-size: 0.875rem;
+  color: #334155;
+  margin: 0;
+}
+
+/* Section Containers */
+.sectionCard {
+  background-color: #ffffff;
+  border-radius: 1rem;
+  padding: 1.5rem 1.75rem;
+  border: 1px solid #e2e8f0;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+}
+
+.sectionTitle {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0 0 1.25rem 0;
+}
+
+/* Grid Materi Terbaru */
+.materiGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.materiCard {
+  background-color: #ffffff;
+  border-radius: 0.75rem;
+  border: 1px solid #e2e8f0;
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+}
+
+.materiCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.06);
+}
+
+.materiThumbnail {
+  height: 140px;
+  padding: 1rem;
+  position: relative;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-start;
+  background-size: cover;
+  background-position: center;
+}
+
+/* Custom Gradients & Backgrounds for Thumbnails */
+.bgMath {
+  background: linear-gradient(135deg, #cbe5ff 0%, #93c5fd 100%);
+}
+
+.bgPhysics {
+  background: linear-gradient(135deg, #e0f2fe 0%, #7dd3fc 100%);
+}
+
+.bgSastra {
+  background: linear-gradient(135deg, #e2e8f0 0%, #cbd5e1 100%);
+}
+
+.subjectBadge {
+  background-color: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(4px);
+  padding: 0.25rem 0.75rem;
+  border-radius: 1rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #0284c7;
+}
+
+.materiFooter {
+  padding: 0.85rem 1rem;
+  border-top: 1px solid #f1f5f9;
+}
+
+.materiTitle {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #334155;
+  margin: 0;
+}
+
+/* List Tugas Mendatang */
+.tugasList {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.tugasItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.25rem;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.75rem;
+  transition: border-color 0.2s, background-color 0.2s;
+  cursor: pointer;
+}
+
+.tugasItem:hover {
+  border-color: #bae6fd;
+  background-color: #f8fafc;
+}
+
+.tugasLeft {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.tugasIcon {
+  width: 40px;
+  height: 40px;
+  border-radius: 0.5rem;
+  background-color: #dbeafe;
+  color: #2563eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tugasTitle {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin: 0 0 0.25rem 0;
+}
+
+.tugasDeadline {
+  font-size: 0.75rem;
+  margin: 0;
+  font-weight: 500;
+}
+
+.deadlineRed {
+  color: #dc2626;
+}
+
+.deadlineGray {
+  color: #64748b;
+}
+
+.chevronIcon {
+  color: #94a3b8;
+}
+.mapelArt {
+  position: absolute;
+  left: 0.75rem;
+  bottom: 0.5rem;
+  width: 120px;
+  height: 90px;
+  pointer-events: none;
+}

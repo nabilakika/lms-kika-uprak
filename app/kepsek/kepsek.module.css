@@ -1,0 +1,619 @@
+/* Layout Utama */
+.pageWrapper {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f0f7ff;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #1e293b;
+}
+
+/* Sidebar Styling */
+.sidebar {
+  width: 260px;
+  background-color: #ffffff;
+  border-right: 1px solid #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.5rem 1rem;
+  flex-shrink: 0;
+}
+
+.logoWrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+  padding-left: 0.5rem;
+}
+
+.logoIcon {
+  width: 42px;
+  height: 42px;
+}
+
+.logoTitle {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #006699;
+  margin: 0;
+}
+
+.logoSubtitle {
+  font-size: 0.75rem;
+  color: #0284c7;
+  margin: 0;
+  font-weight: 600;
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.navItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  color: #0284c7;
+  transition: all 0.2s ease-in-out;
+}
+
+.navItem svg {
+  color: #0284c7;
+}
+
+.navItem:hover {
+  background-color: #e0f2fe;
+}
+
+.navItemActive {
+  background-color: #e0f2fe;
+  color: #0284c7;
+  font-weight: 600;
+}
+
+.logoutBtn {
+  width: 100%;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  background-color: #e0f2fe;
+  color: #006699;
+  border: none;
+  font-weight: 700;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  text-align: center;
+}
+
+.logoutBtn:hover {
+  background-color: #bae6fd;
+}
+
+/* Main Content Area */
+.mainContent {
+  flex: 1;
+  padding: 2rem 2.5rem;
+  overflow-y: auto;
+}
+
+/* Top Bar */
+.topBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.pageTitle {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #006699;
+  margin: 0;
+}
+
+.userInfo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.userName {
+  font-weight: 700;
+  font-size: 0.875rem;
+  color: #006699;
+}
+
+.userAvatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: #7dd3fc;
+  color: #0284c7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Welcome Banner */
+.welcomeBanner {
+  background: linear-gradient(90deg, #93c5fd 0%, #bae6fd 35%, #ffffff 100%);
+  border-radius: 1rem;
+  padding: 1.85rem 2.25rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 2px 10px rgba(14, 165, 233, 0.05);
+}
+
+.welcomeTitle {
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: #006699;
+  margin: 0 0 0.45rem 0;
+}
+
+.welcomeText {
+  font-size: 0.85rem;
+  color: #334155;
+  margin: 0;
+}
+
+/* 4 Stat Cards Grid */
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 1100px) {
+  .statsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .statsGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.statCard {
+  background-color: #ffffff;
+  border-radius: 0.85rem;
+  padding: 1.25rem 1.35rem;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+}
+
+.statTopRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.statIconBox {
+  width: 36px;
+  height: 36px;
+  border-radius: 0.5rem;
+  background-color: #dbeafe;
+  color: #006699;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.badgeGrowth {
+  background-color: #dcfce7;
+  color: #16a34a;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  padding: 0.2rem 0.55rem;
+  border-radius: 9999px;
+}
+
+.badgeNeutral {
+  background-color: #f1f5f9;
+  color: #64748b;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  padding: 0.2rem 0.55rem;
+  border-radius: 9999px;
+}
+
+.badgeTarget {
+  background-color: #bae6fd;
+  color: #0284c7;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  padding: 0.2rem 0.65rem;
+  border-radius: 9999px;
+}
+
+.statLabel {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #64748b;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin: 0 0 0.35rem 0;
+}
+
+.statValueRow {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.statValue {
+  font-size: 1.65rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0;
+}
+
+.miniProgressTrack {
+  flex: 1;
+  height: 7px;
+  background-color: #e0f2fe;
+  border-radius: 9999px;
+  overflow: hidden;
+}
+
+.miniProgressFill {
+  height: 100%;
+  background-color: #00aeef;
+  border-radius: 9999px;
+}
+
+/* Middle Section: Chart & Agenda */
+.middleGrid {
+  display: grid;
+  grid-template-columns: 1.85fr 1fr;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 1024px) {
+  .middleGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.chartCard,
+.agendaCard {
+  background-color: #ffffff;
+  border-radius: 0.85rem;
+  padding: 1.5rem;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1.5rem;
+}
+
+.cardTitle {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0 0 0.25rem 0;
+}
+
+.cardSubtitle {
+  font-size: 0.775rem;
+  color: #64748b;
+  margin: 0;
+}
+
+.classDropdown {
+  padding: 0.45rem 0.9rem;
+  border-radius: 0.5rem;
+  border: 1px solid #cbd5e1;
+  background-color: #f1f5f9;
+  font-size: 0.775rem;
+  font-weight: 600;
+  color: #334155;
+  cursor: pointer;
+  outline: none;
+}
+
+/* SVG Chart Container */
+.chartContainer {
+  width: 100%;
+  padding-top: 0.75rem;
+}
+
+.chartSvg {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.chartLabels {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #475569;
+}
+
+/* Agenda Sekolah List */
+.calendarHeaderIcon {
+  color: #006699;
+}
+
+.agendaList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  margin-bottom: 1.25rem;
+}
+
+.agendaItem {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 0.85rem;
+  border-radius: 0.75rem;
+  border: 1px solid #e2e8f0;
+  background-color: #f8fafc;
+}
+
+.dateBadgeBlue {
+  width: 44px;
+  height: 48px;
+  border-radius: 0.5rem;
+  background-color: #bae6fd;
+  color: #006699;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.dateBadgeGray {
+  width: 44px;
+  height: 48px;
+  border-radius: 0.5rem;
+  background-color: #e2e8f0;
+  color: #475569;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.dateBadgeRed {
+  width: 44px;
+  height: 48px;
+  border-radius: 0.5rem;
+  background-color: #fee2e2;
+  color: #dc2626;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.dateBadgeMuted {
+  width: 44px;
+  height: 48px;
+  border-radius: 0.5rem;
+  background-color: #e2e8f0;
+  color: #64748b;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.dateMonth {
+  font-size: 0.625rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  line-height: 1.1;
+}
+
+.dateDay {
+  font-size: 0.95rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.agendaTitle {
+  font-size: 0.825rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0 0 0.2rem 0;
+}
+
+.agendaMeta {
+  font-size: 0.725rem;
+  color: #64748b;
+  margin: 0;
+}
+
+.viewAllCalendarBtn {
+  width: 100%;
+  padding: 0.7rem;
+  border-radius: 0.55rem;
+  border: 1.5px solid #38bdf8;
+  background-color: #ffffff;
+  color: #0284c7;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.viewAllCalendarBtn:hover {
+  background-color: #f0f9ff;
+}
+
+/* Bottom Section: Laporan Masuk Terbaru */
+.reportsCard {
+  background-color: #ffffff;
+  border-radius: 0.85rem;
+  border: 1px solid #e2e8f0;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+}
+
+.reportsHeader {
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.reportsTitle {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0;
+}
+
+.viewAllLink {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #006699;
+  text-decoration: none;
+}
+
+.viewAllLink:hover {
+  text-decoration: underline;
+}
+
+.tableWrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.table th {
+  background-color: #e0e7ff;
+  padding: 0.8rem 1.5rem;
+  font-size: 0.725rem;
+  font-weight: 700;
+  color: #475569;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.table td {
+  padding: 0.95rem 1.5rem;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 0.8125rem;
+  vertical-align: middle;
+}
+
+.table tr:last-child td {
+  border-bottom: none;
+}
+
+.senderCell {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.senderAvatarGray {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background-color: #cbd5e1;
+  color: #1e293b;
+  font-size: 0.725rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.senderAvatarSlate {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background-color: #94a3b8;
+  color: #0f172a;
+  font-size: 0.725rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.senderName {
+  font-weight: 700;
+  color: #1e293b;
+  line-height: 1.35;
+}
+
+.reportType {
+  color: #475569;
+  line-height: 1.35;
+}
+
+.statusAccepted {
+  display: inline-block;
+  background-color: #dcfce7;
+  color: #16a34a;
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 0.22rem 0.7rem;
+  border-radius: 9999px;
+}
+
+.statusPending {
+  display: inline-block;
+  background-color: #fef3c7;
+  color: #d97706;
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 0.22rem 0.7rem;
+  border-radius: 9999px;
+}
+
+.timeText {
+  color: #64748b;
+  font-size: 0.775rem;
+  line-height: 1.35;
+}
+
+.eyeBtn {
+  background: none;
+  border: none;
+  color: #006699;
+  cursor: pointer;
+  padding: 0.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.eyeBtn:hover {
+  color: #0284c7;
+}

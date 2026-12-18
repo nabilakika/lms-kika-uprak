@@ -1,0 +1,297 @@
+/* Layout Utama */
+.pageWrapper {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f0f7ff;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #1e293b;
+}
+
+/* Sidebar Styling */
+.sidebar {
+  width: 260px;
+  background-color: #ffffff;
+  border-right: 1px solid #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.5rem 1rem;
+  flex-shrink: 0;
+}
+
+.logoWrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+  padding-left: 0.5rem;
+}
+
+.logoIcon {
+  width: 42px;
+  height: 42px;
+}
+
+.logoTitle {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #006699;
+  margin: 0;
+}
+
+.logoSubtitle {
+  font-size: 0.75rem;
+  color: #0284c7;
+  margin: 0;
+  font-weight: 600;
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+/* Nav Item Styling */
+.navItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  color: #0284c7;
+  transition: all 0.2s ease-in-out;
+}
+
+.navItem svg {
+  color: #0284c7;
+}
+
+.navItem:hover {
+  background-color: #e0f2fe;
+}
+
+.navItemActive {
+  background-color: #e0f2fe;
+  color: #0284c7;
+  font-weight: 600;
+}
+
+.logoutBtn {
+  width: 100%;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  background-color: #e0f2fe;
+  color: #006699;
+  border: none;
+  font-weight: 700;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  text-align: center;
+}
+
+.logoutBtn:hover {
+  background-color: #bae6fd;
+}
+
+/* Main Content Area */
+.mainContent {
+  flex: 1;
+  padding: 2rem 2.5rem;
+  overflow-y: auto;
+}
+
+/* Top Bar */
+.topBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.pageTitle {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #006699;
+  margin: 0;
+}
+
+.userInfo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.userName {
+  font-weight: 700;
+  font-size: 0.875rem;
+  color: #006699;
+}
+
+.userAvatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: #7dd3fc;
+  color: #0284c7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Welcome Banner dengan Sudut Membulat (Rounded) */
+.welcomeBanner {
+  background: linear-gradient(90deg, #7dd3fc 0%, #bae6fd 35%, #ffffff 100%);
+  border-radius: 1rem;
+  padding: 1.85rem 2.25rem;
+  margin-bottom: 1.75rem;
+  box-shadow: 0 2px 10px rgba(14, 165, 233, 0.05);
+}
+
+.welcomeTitle {
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: #006699;
+  margin: 0 0 0.5rem 0;
+}
+
+.welcomeText {
+  font-size: 0.875rem;
+  color: #334155;
+  margin: 0;
+  max-width: 520px;
+  line-height: 1.45;
+}
+
+/* Summary Analytics Cards Grid */
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 1.75rem;
+}
+
+@media (max-width: 768px) {
+  .statsGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.statCard {
+  background-color: #ffffff;
+  border-radius: 0.85rem;
+  padding: 1.35rem 1.5rem;
+  border: 1px solid #cbd5e1;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+}
+
+.statIconWrapper {
+  width: 36px;
+  height: 36px;
+  border-radius: 0.5rem;
+  background-color: #bae6fd;
+  color: #006699;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.statLabel {
+  font-size: 0.775rem;
+  font-weight: 700;
+  color: #475569;
+  margin-bottom: 0.35rem;
+}
+
+.statValue {
+  font-size: 1.85rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0;
+}
+
+/* Progress Section Card */
+.progressCard {
+  background-color: #ffffff;
+  border-radius: 0.85rem;
+  padding: 1.5rem 1.75rem;
+  border: 1px solid #cbd5e1;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+}
+
+.progressHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.75rem;
+}
+
+.progressTitle {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0;
+}
+
+.moreOptionsBtn {
+  background: none;
+  border: none;
+  color: #006699;
+  cursor: pointer;
+  padding: 0.25rem;
+  border-radius: 0.375rem;
+}
+
+.moreOptionsBtn:hover {
+  background-color: #f1f5f9;
+}
+
+/* Progress List Items */
+.progressList {
+  display: flex;
+  flex-direction: column;
+  gap: 1.35rem;
+}
+
+.progressItem {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.progressItemMeta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.deptName {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.deptPercentage {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: #334155;
+}
+
+.progressBarTrack {
+  width: 100%;
+  height: 12px;
+  background-color: #e0e7ff;
+  border-radius: 9999px;
+  overflow: hidden;
+}
+
+.progressBarFill {
+  height: 100%;
+  border-radius: 9999px;
+  transition: width 0.4s ease-in-out;
+}
