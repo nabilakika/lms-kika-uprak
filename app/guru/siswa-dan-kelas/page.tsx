@@ -11,6 +11,7 @@ interface StudentItem {
   nisn: string;
   initials?: string;
   class: string;
+  
   gender: 'L' | 'P';
   parentContact: string;
   status: 'Aktif' | 'Nonaktif';
